@@ -28,7 +28,7 @@ Booqy is a multi-tenant restaurant SaaS (booking, ordering, catering, marketing)
 
 **Copy and style:**
 - All site copy is Swedish.
-- Never use the em dash (U+2014) or en dash (U+2013), not even as `&mdash;` or `&ndash;`. Use a comma, colon, parentheses or a hyphen.
+- Never use the em dash (U+2014) or en dash (U+2013), not even as HTML entities. Use a comma, colon, parentheses or a hyphen.
 - Check every UI change yourself at phone (390), tablet (820) and desktop (1440) widths, in every theme the site has.
 - Never put secrets in the repo (deploys use OIDC; `booqy.json` holds nothing secret).
 
