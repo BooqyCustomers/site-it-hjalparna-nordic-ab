@@ -2,8 +2,9 @@
 
 This file is read automatically by Claude Code. Keep it current: when you finish a task, update "State of this repo" (date, what changed, what is left) in the same commit.
 
-## State of this repo (updated 2026-11-30)
+## State of this repo (updated 2026-12-25)
 
+- 2026-12-25: `/ko` is registered whenever the plan has the queue, not only with `publicJoin` (the guest's SMS link `/ko#<token>`; `src/App.tsx`, test in `src/App.test.tsx`). Released together with site-kit 0.17.0: with an older kit the page still says there is no queue.
 - IT-hjälparna Nordic AB's site (Booqy's own test organisation), created from site-template on 2026-11-18. Dev preview: https://it-hjalparna-nordic-ab.dev.booqy.se (`booqy.json` dev.previewUrl). Production from `main` (prod account, https://it-hjalparna-nordic-ab.booqy.se).
 - Uses site-kit 0.8.2 (`package.json`): catering v2 with totals only (guests see exkl. moms, moms and totalt, never per-dish prices), buttons without glow or hover lift.
 - 2026-11-30: `main` (one "Initialize main" commit) is merged into `dev` with `--allow-unrelated-histories` (dev's content kept), so the two now share history and `dev` goes to `main` by an ordinary PR.
